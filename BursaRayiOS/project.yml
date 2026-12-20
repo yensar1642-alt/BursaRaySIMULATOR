@@ -1,0 +1,26 @@
+# YEDEK YOL: BursaRay.xcodeproj açılmaz/bozuk görünürse `brew install xcodegen && xcodegen generate` ile yeniden üretin.
+name: BursaRay
+options:
+  deploymentTarget: { iOS: "15.0" }
+targets:
+  BursaRay:
+    type: application
+    platform: iOS
+    sources:
+      - path: BursaRay
+        excludes: [Game, Info.plist]
+      - path: BursaRay/Game
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.bursaray
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: BursaRay/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO

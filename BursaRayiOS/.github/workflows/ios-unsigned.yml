@@ -1,0 +1,20 @@
+name: iOS imzasız IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Oyun dosyalarını denetle
+        run: ./scripts/verify_game.sh
+      - name: Xcode sürümü
+        run: xcodebuild -version
+      - name: İmzasız IPA derle
+        run: ./scripts/build_unsigned_ipa.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BursaRay-unsigned-ipa
+          path: build/BursaRay-unsigned.ipa

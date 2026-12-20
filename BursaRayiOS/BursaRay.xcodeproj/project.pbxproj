@@ -1,0 +1,264 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B9E4D5CB62005AEE8F9264B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EA2E3FF0A4B09D41F557F /* AppDelegate.swift */; };
+		6077E9F3A1E1918AFDB40C03 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B84B66E92BAE8A54A6E580DC /* SceneDelegate.swift */; };
+		8CDC4D680942897DED9DEFA6 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EFE1EB25E562D865CA76872 /* GameViewController.swift */; };
+		7A816AB8282BAE9A39973AA0 /* LocalSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E9438C20DE42B88BCB0C5FD /* LocalSchemeHandler.swift */; };
+		ED8E5E853D8B363B901AADE6 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = F793DB7405A923C3B429660D /* Config.swift */; };
+		028BCD1ADB3ABB78AF572DF9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D6E2F6208CBD256D2813C6CE /* Assets.xcassets */; };
+		92812CAEAF97D1B04EBC06DD /* Game in Resources */ = {isa = PBXBuildFile; fileRef = 2DD33E36EB2C06270AC3F096 /* Game */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D86EA2E3FF0A4B09D41F557F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B84B66E92BAE8A54A6E580DC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		7EFE1EB25E562D865CA76872 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		1E9438C20DE42B88BCB0C5FD /* LocalSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSchemeHandler.swift; sourceTree = "<group>"; };
+		F793DB7405A923C3B429660D /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		F485ECE0A1A409E20D10CD43 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D6E2F6208CBD256D2813C6CE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2DD33E36EB2C06270AC3F096 /* Game */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Game; sourceTree = "<group>"; };
+		3239C3C2ED74CFE4507D2C4D /* BursaRay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BursaRay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4372D90EF5435F9C7D623EEF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F504C9DC93C0E5CD6BE5AA1 = {
+			isa = PBXGroup;
+			children = (
+				9D48F731E6F185D26BBF8A42 /* BursaRay */,
+				CA314E7C668AD4A2E3220E27 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9D48F731E6F185D26BBF8A42 /* BursaRay */ = {
+			isa = PBXGroup;
+			children = (
+				D86EA2E3FF0A4B09D41F557F /* AppDelegate.swift */,
+				B84B66E92BAE8A54A6E580DC /* SceneDelegate.swift */,
+				7EFE1EB25E562D865CA76872 /* GameViewController.swift */,
+				1E9438C20DE42B88BCB0C5FD /* LocalSchemeHandler.swift */,
+				F793DB7405A923C3B429660D /* Config.swift */,
+				F485ECE0A1A409E20D10CD43 /* Info.plist */,
+				D6E2F6208CBD256D2813C6CE /* Assets.xcassets */,
+				2DD33E36EB2C06270AC3F096 /* Game */,
+			);
+			path = BursaRay;
+			sourceTree = "<group>";
+		};
+		CA314E7C668AD4A2E3220E27 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3239C3C2ED74CFE4507D2C4D /* BursaRay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A77248CC61624061DA2F6BD /* BursaRay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6540EB251F28569A18C80C32 /* Build configuration list for PBXNativeTarget "BursaRay" */;
+			buildPhases = (
+				11A6279466DAEBC17B836010 /* Sources */,
+				4372D90EF5435F9C7D623EEF /* Frameworks */,
+				504D637A9BBE1B8BAA51F182 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BursaRay;
+			productName = BursaRay;
+			productReference = 3239C3C2ED74CFE4507D2C4D /* BursaRay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3E70BFDF0CEFF2C294B6AAF4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7A77248CC61624061DA2F6BD = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A68BE37E5F38D239E06852AC /* Build configuration list for PBXProject "BursaRay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				en,
+				Base,
+			);
+			mainGroup = 2F504C9DC93C0E5CD6BE5AA1;
+			productRefGroup = CA314E7C668AD4A2E3220E27 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A77248CC61624061DA2F6BD /* BursaRay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		504D637A9BBE1B8BAA51F182 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				028BCD1ADB3ABB78AF572DF9 /* Assets.xcassets in Resources */,
+				92812CAEAF97D1B04EBC06DD /* Game in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11A6279466DAEBC17B836010 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B9E4D5CB62005AEE8F9264B /* AppDelegate.swift in Sources */,
+				6077E9F3A1E1918AFDB40C03 /* SceneDelegate.swift in Sources */,
+				8CDC4D680942897DED9DEFA6 /* GameViewController.swift in Sources */,
+				7A816AB8282BAE9A39973AA0 /* LocalSchemeHandler.swift in Sources */,
+				ED8E5E853D8B363B901AADE6 /* Config.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		50A1241B5D178DFD4378998D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		554DE0B7A1C6D546BE2A3955 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0F989E19AB1A6CCCB7ADD5F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BursaRay/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.bursaray;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4ACECE43988C1C086FF5FEFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BursaRay/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.bursaray;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A68BE37E5F38D239E06852AC /* Build configuration list for PBXProject "BursaRay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50A1241B5D178DFD4378998D /* Debug */,
+				554DE0B7A1C6D546BE2A3955 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6540EB251F28569A18C80C32 /* Build configuration list for PBXNativeTarget "BursaRay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F989E19AB1A6CCCB7ADD5F5 /* Debug */,
+				4ACECE43988C1C086FF5FEFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3E70BFDF0CEFF2C294B6AAF4 /* Project object */;
+}
